@@ -1,0 +1,14 @@
+id501 a activat modul InterUrban
+Masina Renault Clio Id500 a fost adaugata in flota!
+InterUrban Mercedes id501 a fost adaugata in flota!
+Tir Volvo id502 a fost adaugata in flota!
+Masina Renault Clio Id500 si a pornit motorul!
+Autobuz Mercedes id501 si a pornit motorul!
+Tir Volvo id502 si a pornit motorul!
+Masina Renault Clio Id500(300) are motorul pornit!
+Autobuz Mercedes id501(1500) are motorul pornit!
+Tir Volvo id502(10000) are motorul pornit!
+Autovehiculul cautat nu exista in flota!
+id501 a fost exclus din flota!
+Masina Renault Clio Id500(300) are motorul pornit!
+Tir Volvo id502(10000) are motorul pornit!
